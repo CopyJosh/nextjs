@@ -32,3 +32,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/import?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+
+## Security baseline (2026-10-23)
+
+Use Node 24 and npm 11.19.1. Run `npm ci`, then `npm run build`.
+The lockfile pins Next 16.4.2 and React 19.2.9. The previous Next 10 line is unsupported.
+The production page and `/api/hello` passed local HTTP checks.
+`npm audit` reports zero findings for the current lockfile.
+See the [Next support policy](https://nextjs.org/support-policy) and [upgrade guide](https://nextjs.org/docs/pages/guides/upgrading/version-16).
+No deployment is established for this legacy example. No deployment occurred.
